@@ -3,7 +3,7 @@
  * OSS.Fund has no public API or webhooks; GitHub Markdown is the source they publish.
  *
  * Usage: pnpm catalog:sync-oss-fund
- * Prefers local clone at %code%/github.com/.clones/oss-fund/directory, else a shallow git clone.
+ * Prefers local clone at %CODE_ROOT%/github.com/.clones/oss-fund/directory, else a shallow git clone.
  *
  * Provenance: each imported row keeps sticky `firstImportedAt` across regenerations and
  * bumps `lastUpdatedAt` when the source-derived content hash changes. Attribution text is
@@ -26,7 +26,7 @@ import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const outFile = join(root, "src", "lib", "oss-fund-seed.generated.ts");
-const CODE_ROOT = process.env.code || process.env.CODE_ROOT || "C:\\code";
+const CODE_ROOT = process.env.CODE_ROOT || "C:\\code";
 const localClone = join(CODE_ROOT, "github.com", ".clones", "oss-fund", "directory");
 
 /** First commit that introduced the generated seed (git history). Used to backfill sticky dates. */
