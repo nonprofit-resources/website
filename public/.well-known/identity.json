@@ -1,0 +1,55 @@
+{
+  "spec": "1",
+  "name": "Nonprofit Resources",
+  "url": "https://nonprofit-resources.org",
+  "use": {
+    "default": "mark"
+  },
+  "resources": [
+    {
+      "id": "mark",
+      "role": "mark",
+      "colorway": "full",
+      "variants": [
+        {
+          "id": "mark",
+          "tag": "1",
+          "mediaType": "image/svg+xml",
+          "url": "https://nonprofit-resources.org/.well-known/identity/mark/1.svg",
+          "sha256": "198ef6544226f0fe8b345914c8319fca07f3cce5209ca7ca803e5aadcb71a478",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "lockup",
+      "role": "lockup",
+      "colorway": "full",
+      "variants": [
+        {
+          "id": "lockup",
+          "tag": "1",
+          "mediaType": "image/svg+xml",
+          "url": "https://nonprofit-resources.org/.well-known/identity/lockup/1.svg",
+          "sha256": "d6013d48a5c7844107fc5e300d2f7235622db8ea024ba1045928a99c972689a1",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "app-icon",
+      "role": "app-icon",
+      "colorway": "full",
+      "variants": [
+        {
+          "id": "app-icon-256",
+          "tag": "1",
+          "mediaType": "image/png",
+          "url": "https://nonprofit-resources.org/.well-known/identity/app-icon/1.png",
+          "sha256": "c71d3f78bf96cb2db451fc8696168f4547b297e1e7beb526db1de92be5f52b3d",
+          "default": true
+        }
+      ]
+    }
+  ]
+}
